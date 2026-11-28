@@ -1,59 +1,69 @@
-# Project
+TuneVerse – Music Discovery Website 🎵
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.2.
+TuneVerse is a music discovery website built with Angular that allows users to explore music-related content through an interactive and visually engaging interface. It features music cards, detailed content pages and an image carousel, making it easy to browse and learn more about different music selections.
 
-## Development server
+Features
 
-To start a local development server, run:
+- Music Cards: Displays music-related content in an organized card layout.
+- Detailed Views: Clicking on a card opens a separate page with the corresponding image, description and additional information.
+- Image Carousel: Includes a carousel featuring three images to enhance the browsing experience.
+- API Integration: Uses a custom mock API to retrieve and display music-related information.
+- Responsive Interface: Provides a structured layout for browsing the website.
 
-```bash
-ng serve
-```
+Technologies Used
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Angular
+- TypeScript
+- HTML
+- CSS
+- Mock API
 
-## Code scaffolding
+Project Structure
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+The project follows the standard Angular application structure, with its source code organized inside the "src" directory.
 
-```bash
-ng generate component component-name
-```
+Getting Started
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Follow these steps to run the project locally.
 
-```bash
-ng generate --help
-```
+Prerequisites
 
-## Building
+- Node.js
+- npm
+- Angular CLI
 
-To build the project run:
+Installation
 
-```bash
-ng build
-```
+1. Clone the repository:
+   
+   git clone https://github.com/akhila-18asgar/TuneVerse.git
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+2. Navigate to the project directory:
+   
+   cd TuneVerse
 
-## Running unit tests
+3. Install the dependencies:
+   
+   npm install
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+4. Start the development server:
+   
+   ng serve
 
-```bash
-ng test
-```
+5. Open your browser and navigate to:
+   
+   http://localhost:4200/
 
-## Running end-to-end tests
+The application will automatically reload whenever changes are made to the source files.
 
-For end-to-end (e2e) testing, run:
+Future Improvements
 
-```bash
-ng e2e
-```
+- Add music search and filtering options.
+- Enhance the user experience with additional interactive features.
+- Improve the interface and expand the available music content.
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Author
 
-## Additional Resources
+Akhila M A
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+"GitHub Profile" (https://github.com/akhila-18asgar)
