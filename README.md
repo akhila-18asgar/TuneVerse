@@ -1,6 +1,6 @@
 TuneVerse – Music Discovery Website 🎵
 
-TuneVerse is a music discovery website built with Angular that allows users to explore music-related content through an interactive and visually engaging interface. It features music cards, detailed content pages and an image carousel, making it easy to browse and learn more about different music selections.
+TuneVerse is a music discovery website built with Angular that allows users to explore music-related content through an interactive and visually engaging interface. It features music cards, detailed content pages and an image carousel, making it easy to browse and learn more about different song selections.
 
 Features
 
@@ -56,11 +56,6 @@ Installation
 
 The application will automatically reload whenever changes are made to the source files.
 
-Future Improvements
-
-- Add music search and filtering options.
-- Enhance the user experience with additional interactive features.
-- Improve the interface and expand the available music content.
 
 Author
 
